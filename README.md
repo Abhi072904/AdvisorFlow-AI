@@ -1,5 +1,7 @@
 # AdvisorFlow AI
 
+Public project copy for CMPSC 431W (Database Management Systems). This is separate from the course’s Classroom50 repository.
+
 AdvisorFlow is an academic advising prototype. Students can compare course plans and ask for help. Advisors can review the evidence behind a recommendation and approve an outreach draft before anything is sent.
 
 ## What it does
